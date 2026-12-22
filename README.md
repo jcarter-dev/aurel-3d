@@ -1,6 +1,6 @@
 # AUREL | Form in Motion
 
-An interactive 3D website that explores how geometry, lighting and motion can shape a digital experience. The three sculptures are generated from mathematical curves and rendered in the browser using WebGL. The site is built with HTML, CSS and JavaScript and has no third-party runtime dependencies.
+A JXSH frontend project exploring how real-time 3D geometry, lighting and motion can shape a digital experience. The three sculptures are generated from mathematical curves and rendered in the browser using WebGL. The site is built with HTML, CSS and JavaScript and has no third-party runtime dependencies.
 
 **[Live demo](https://jcarter-dev.github.io/aurel-3d/)** · [Source](docs/index.html)
 

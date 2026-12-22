@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added the JXSH signature to the exhibition and footer, with a link to the developer portfolio.
+- Refreshed desktop and mobile screenshots.
+
 ## 1.0.0 — 2026-12-22
 
 - Initial interactive WebGL exhibition with three procedural models and four materials.

@@ -34,3 +34,10 @@ canvas#sculpture[hidden]{display:none!important}
 
 /* Compact footer with explicit text spacing, even if CSS is cached. */
 footer{gap:16px;flex-wrap:wrap}footer .footer-credit{display:inline-flex;align-items:center;min-height:44px;font:700 .75rem/1.5 ui-monospace,Consolas,monospace;letter-spacing:.1em;white-space:nowrap}footer>a:last-child{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}footer a:hover{color:var(--paper)}
+
+/* Original geometric display lettering. No downloadable font needed. */
+.project-brand .aurel-wordmark{position:relative;width:139px;height:26px;color:var(--paper)}
+.aurel-wordmark svg{display:block;width:100%;height:100%;overflow:visible}
+.wordmark-text{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:760px){.project-brand .aurel-wordmark{width:112px;height:21px}}
+@media(max-width:360px){.project-brand .aurel-wordmark{width:105px;height:20px}}

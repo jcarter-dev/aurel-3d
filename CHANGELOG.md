@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Unified the header with the shared JXSH badge, project category and application name. Simplified the footer to a spaced portfolio credit and back-to-top link.
+- Added original geometric AUREL display lettering without a font dependency.
 - Refreshed desktop and mobile screenshots.
 
 ## 1.0.0 — 2026-12-22

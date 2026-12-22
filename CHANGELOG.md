@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added the JXSH signature to the exhibition and footer, with a link to the developer portfolio.
+- Unified the header with the shared JXSH badge, project category and application name. Added a footer link to the developer portfolio.
 - Refreshed desktop and mobile screenshots.
 
 ## 1.0.0 — 2026-12-22

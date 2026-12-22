@@ -36,4 +36,4 @@ These are open until tested on actual devices. Browser-width emulation is not eq
 
 ### JXSH signature update
 
-Seven geometry tests passed. Chromium verified the branded desktop exhibition, live model/material selection and motion pause. The 412-pixel phone-width preview showed live 3D and material selection; the 320-pixel static fallback and compact navigation were visually checked. These are browser-width checks, not physical-device tests.
+Seven geometry tests passed. Chromium verified the shared JXSH header and branded desktop exhibition, live model/material selection and motion pause. The 412-pixel phone-width preview showed live 3D and material selection; the 320-pixel static fallback and compact navigation were visually checked. These are browser-width checks, not physical-device tests.

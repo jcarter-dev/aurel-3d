@@ -22,3 +22,12 @@ canvas#sculpture[hidden]{display:none!important}
 .footer-credit .brandmark:hover{background:#f0eee7;color:#0a0b0d}
 @media(forced-colors:active){.brandmark{border-color:ButtonText;color:ButtonText;background:Canvas}}
 @media(max-width:360px){.nav{gap:8px}.wordmark{font-size:17px;letter-spacing:.12em}.mark{width:22px;height:22px}.nav nav{gap:6px}.motion{padding:7px 8px;gap:5px}}
+
+/* The shared portfolio header: JXSH badge, category, project name. */
+.project-brand{display:grid;align-content:center;gap:.24rem;flex-shrink:0}
+.project-brand .eyebrow{margin:0;gap:.65rem;color:#abaeaa;font:700 .75rem/1.5 ui-monospace,Consolas,monospace;letter-spacing:.13em;white-space:nowrap}
+.project-brand .brandmark{padding:.23rem .45rem;border:1px solid #737770;border-radius:4px;color:#f0eee7;background:#17191a;font:inherit}
+.project-brand .wordmark{font-size:24px;line-height:1;letter-spacing:.13em}
+@media(max-width:760px){.project-brand{gap:.22rem}.project-brand .eyebrow{font-size:10px;gap:.4rem;letter-spacing:.08em}.project-brand .wordmark{font-size:20px}.project-brand .brandmark{padding:.18rem .35rem}}
+@media(max-width:360px){.project-brand .wordmark{font-size:18px}.nav nav a{font-size:10px}.nav{gap:6px}}
+@media(forced-colors:active){.project-brand .brandmark{border-color:ButtonText;color:ButtonText;background:Canvas}}

@@ -2,6 +2,8 @@
 
 An interactive 3D website that explores how geometry, lighting and motion can shape a digital experience. The three sculptures are generated from mathematical curves and rendered in the browser using WebGL. The site is built with HTML, CSS and JavaScript and has no third-party runtime dependencies.
 
+**[Live demo](https://jcarter-dev.github.io/aurel-3d/)** · [Source](docs/index.html)
+
 ![AUREL desktop exhibition](project/images/aurel-desktop.webp)
 
 [Mobile view](project/images/aurel-mobile.webp) · [Case study](project/CASE_STUDY.md) · [Technical notes](project/TECHNICAL.md) · [Testing](project/TESTING.md)

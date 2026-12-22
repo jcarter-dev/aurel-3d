@@ -31,3 +31,6 @@ canvas#sculpture[hidden]{display:none!important}
 @media(max-width:760px){.project-brand{gap:.22rem}.project-brand .eyebrow{font-size:10px;gap:.4rem;letter-spacing:.08em}.project-brand .wordmark{font-size:20px}.project-brand .brandmark{padding:.18rem .35rem}}
 @media(max-width:360px){.project-brand .wordmark{font-size:18px}.nav nav a{font-size:10px}.nav{gap:6px}}
 @media(forced-colors:active){.project-brand .brandmark{border-color:ButtonText;color:ButtonText;background:Canvas}}
+
+/* Compact footer with explicit text spacing, even if CSS is cached. */
+footer{gap:16px;flex-wrap:wrap}footer .footer-credit{display:inline-flex;align-items:center;min-height:44px;font:700 .75rem/1.5 ui-monospace,Consolas,monospace;letter-spacing:.1em;white-space:nowrap}footer>a:last-child{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}footer a:hover{color:var(--paper)}
